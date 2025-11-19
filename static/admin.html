@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Admin Panel — RealTrust</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+  <!-- Admin CSS -->
+  <link rel="stylesheet" href="css/admin.css"/>
+
+  <!-- Cropper.js CSS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.13/cropper.min.css" rel="stylesheet"/>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="admin-header">
+    <div class="admin-nav">
+
+      <div class="admin-logo">
+        <div class="admin-logo-text">Admin Panel</div>
+      </div>
+
+     
+
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="admin-container">
+
+    <!-- TABS -->
+    <div class="admin-tabs">
+      <button data-tab="projects" class="active">Projects</button>
+      <button data-tab="clients">Clients</button>
+      <button data-tab="contacts">Contact Responses</button>
+      <button data-tab="subscribers">Subscribers</button>
+    </div>
+
+    <!-- PROJECTS TAB -->
+    <section id="tab-projects" class="tab-content" style="display:block;">
+
+      <h3 class="admin-title">Add Project</h3>
+
+      <form id="add-project" class="admin-form" enctype="multipart/form-data">
+        <input name="name" placeholder="Project name" required>
+        <textarea name="description" placeholder="Description"></textarea>
+
+        <input id="project-image-input" name="image" type="file" accept="image/*">
+        <button type="submit" class="admin-btn" style="margin-top:10px;">Add Project</button>
+      </form>
+
+      <h3 class="admin-title">Existing Projects</h3>
+      <div id="projects-admin-list" class="admin-grid"></div>
+
+    </section>
+
+    <!-- CLIENTS TAB -->
+    <section id="tab-clients" class="tab-content">
+
+      <h3 class="admin-title">Add Client</h3>
+
+      <form id="add-client" class="admin-form" enctype="multipart/form-data">
+        <input name="name" placeholder="Client name" required>
+        <input name="designation" placeholder="Designation (e.g., CEO)" required>
+        <textarea name="description" placeholder="Description"></textarea>
+
+        <input id="client-image-input" name="image" type="file" accept="image/*">
+        <button type="submit" class="admin-btn">Add Client</button>
+      </form>
+
+      <h3 class="admin-title">Existing Clients</h3>
+      <div id="clients-admin-list" class="admin-grid"></div>
+
+    </section>
+
+    <!-- CONTACT FORM RESPONSES -->
+    <section id="tab-contacts" class="tab-content">
+
+      <h3 class="admin-title">Contact Form Responses</h3>
+      <table id="contacts-table" class="admin-table"></table>
+
+    </section>
+
+    <!-- SUBSCRIBERS -->
+    <section id="tab-subscribers" class="tab-content">
+
+      <h3 class="admin-title">Subscribed Emails</h3>
+      <table id="subscribers-table" class="admin-table"></table>
+
+    </section>
+
+  </main>
+
+  <!-- CROP MODAL -->
+  <div id="crop-modal" class="crop-modal">
+    <div class="crop-box">
+      <img id="crop-image" src="">
+
+      <div class="crop-actions">
+        <button id="crop-cancel" class="admin-btn" style="background:#ccc;color:#000;">Cancel</button>
+        <button id="crop-apply" class="admin-btn">Apply</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.13/cropper.min.js"></script>
+  <script src="js/admin.js"></script>
+
+</body>
+</html>

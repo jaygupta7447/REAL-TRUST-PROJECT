@@ -1,0 +1,290 @@
+/* ======================================================
+   ADMIN PANEL BASE
+====================================================== */
+body {
+    background: #f4f7ff;
+    font-family: "Poppins", sans-serif;
+}
+
+.admin-container {
+    width: 92%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 0 50px;
+}
+
+.admin-title {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 18px;
+    color: #002a66;
+}
+
+/* ======================================================
+   TOP NAV / HEADER
+====================================================== */
+.admin-header {
+    background: #fff;
+    padding: 14px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.admin-nav {
+    width: 92%;
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.admin-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.admin-logo img {
+    height: 42px;
+}
+
+.admin-logo-text {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0055ff;
+}
+
+#logoutBtn {
+    background: #ff3b3b;
+    color: #fff;
+    padding: 10px 16px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+#logoutBtn:hover {
+    background: #d10000;
+}
+
+/* ======================================================
+   TABS
+====================================================== */
+.admin-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.admin-tabs button {
+    background: #fff;
+    border: 2px solid #dce4ff;
+    padding: 10px 16px;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: 0.3s;
+    font-weight: 600;
+}
+
+.admin-tabs button:hover {
+    background: #0055ff;
+    color: #fff;
+}
+
+.admin-tabs .active {
+    background: #0055ff;
+    color: #fff;
+}
+
+/* ======================================================
+   TAB CONTENT
+====================================================== */
+.tab-content {
+    display: none;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* ======================================================
+   FORMS (PROJECTS & CLIENTS)
+====================================================== */
+.admin-form {
+    background: #fff;
+    padding: 29px;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+    max-width: 610px;
+}
+
+.admin-form input,
+.admin-form textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccd6f6;
+    margin-bottom: 12px;
+    font-size: 15px;
+}
+
+.admin-form textarea {
+    resize: none;
+    min-height: 100px;
+}
+
+.admin-btn {
+    background: #0055ff;
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 8px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.admin-btn:hover {
+    background: #003ec9;
+}
+
+/* ======================================================
+   GRID (PROJECTS & CLIENTS)
+====================================================== */
+.admin-grid {
+    margin-top: 25px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 20px;
+}
+
+.admin-card {
+    background: #fff;
+    padding: 14px;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+    transition: 0.2s;
+}
+
+.admin-card:hover {
+    transform: translateY(-4px);
+}
+
+.admin-card img {
+    width: 100%;
+    height: 180px;
+    border-radius: 10px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.admin-card h4 {
+    font-size: 18px;
+    color: #002a66;
+}
+
+.admin-card p {
+    font-size: 14px;
+    color: #444;
+    margin-top: 6px;
+}
+
+.delete-btn {
+    margin-top: 8px;
+    background: #ff3333;
+    color: #fff;
+    padding: 8px 14px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.delete-btn:hover {
+    background: #c90000;
+}
+
+/* ======================================================
+   TABLES (CONTACTS & SUBSCRIBERS)
+====================================================== */
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+}
+
+.admin-table th {
+    background: #0055ff;
+    color: #fff;
+    padding: 12px;
+    font-size: 15px;
+}
+
+.admin-table td {
+    padding: 12px;
+    border-bottom: 1px solid #e6e6e6;
+}
+
+.admin-table tr:hover td {
+    background: #f3f6ff;
+}
+
+/* ======================================================
+   IMAGE CROP MODAL
+====================================================== */
+.crop-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.65);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 9000;
+}
+
+.crop-box {
+    background: white;
+    padding: 18px;
+    border-radius: 12px;
+    max-width: 90%;
+    max-height: 90%;
+    overflow: auto;
+}
+
+.crop-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+/* ======================================================
+   RESPONSIVE
+====================================================== */
+@media (max-width: 768px) {
+    .admin-tabs {
+        flex-direction: column;
+        gap: 8px;
+    }
+    .admin-form {
+        padding: 16px;
+    }
+    .admin-card img {
+        height: 160px;
+    }
+    .admin-table th,
+    .admin-table td {
+        font-size: 13px;
+        padding: 8px;
+    }
+}

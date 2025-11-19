@@ -1,0 +1,515 @@
+/* GLOBAL */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+body { background: #fff; color: #333; }
+.container { width: 90%; max-width: 1200px; margin: auto; }
+
+/* NAVBAR */
+header { 
+    background: #fff; 
+    padding: 15px 0; 
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); 
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+.nav { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+}
+
+/* Logo Text Styling */
+.logo-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-img {
+    height: 45px;
+    width: auto;
+}
+
+.logo-text {
+    font-size: 36px;
+    font-weight: 900;
+    color: #0055ff;
+    letter-spacing: 1px;
+}
+
+
+/* If using image logo, use this instead:
+.logo { height: 55px; width: auto; }
+*/
+
+nav a { 
+    margin-left: 25px; 
+    text-decoration: none; 
+    color: #333; 
+    font-weight: 600; 
+    font-size: 16px;
+}
+nav a:hover {
+    color: #0055ff;
+}
+
+/* BUTTONS */
+.btn-primary { 
+    background: #0055ff; 
+    color: #fff; 
+    padding: 12px 25px; 
+    border: 0; 
+    border-radius: 6px; 
+    cursor: pointer; 
+    transition: 0.3s;
+}
+.btn-primary.small { padding: 8px 18px; }
+.btn-primary.full { width: 100%; }
+
+.btn-primary:hover {
+    background: #003bb3;
+}
+
+/* HERO SECTION */
+/* HERO SECTION (IMAGE + FORM) */
+
+/* HERO SECTION */
+.hero {
+    width: 100%;
+    height: 630px;
+    background: url("../Images/hero1.svg") center/cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;    /* Center form vertically */
+}
+
+/* HERO CONTENT LAYOUT */
+.hero-overlay {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;  
+    padding: 0 70px; /* adjust left-right spacing */
+}
+
+/* LEFT TEXT */
+.hero-left h1 {
+    font-size: 52px;
+    font-weight: 800;
+    color: white;
+    line-height: 1.2;
+    max-width: 450px;
+}
+
+/* RIGHT FORM SIDE */
+.hero-right {
+    width: 380px;  /* ensures form box doesn't shrink */
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* FORM BOX */
+.hero-form-box {
+    background: #1d3c6a;
+    padding: 35px 30px;
+    width: 100%;
+    border-radius: 12px;
+    color: #fff;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+
+    /* Height Adjustment */
+    min-height: 430px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* FORM TITLE */
+.hero-form-box h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* INPUT FIELDS */
+.hero-form-box form {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;  /* evenly spaced */
+}
+
+.hero-form-box form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 4px;
+    outline: none;
+    font-size: 16px;
+}
+
+/* BUTTON */
+.hero-form-box button {
+    width: 100%;
+    padding: 14px;
+    background: #ff6a00;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 17px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-form-box button:hover {
+    background: #e85d00;
+}
+
+
+
+   
+
+/* WHY CHOOSE US */
+.why { 
+    text-align: center; 
+    padding: 60px 0; 
+}
+.why h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    color: #002a66;
+}
+.why-card img {
+    width: 80px;         /* fixed width */
+    height: 80px;        /* fixed height */
+    object-fit: contain; /* keeps original shape (no distortion) */
+    border-radius: 50%;  /* makes icon round */
+    background: #e7f0ff; /* optional soft background */
+    padding: 10px;       /* spacing inside the circle */
+    margin-bottom: 10px; /* spacing below icon */
+}
+
+.why-grid { 
+    display: flex; 
+    justify-content: space-between; 
+    gap: 20px; 
+    margin-top: 40px; 
+}
+.why-card { 
+    width: 30%; 
+    background: #fff; 
+    padding: 25px; 
+    border-radius: 10px; 
+    box-shadow: 0 0 10px rgba(0,0,0,0.08); 
+}
+.why-card h3 {
+    font-size: 20px;
+    margin-top: 15px;
+}
+.why-card p {
+    font-size: 14px;
+    color: #555;
+    margin-top: 8px;
+}
+
+/* ABOUT SECTION */
+.about { padding: 60px 0; }
+.about-grid { 
+    display: grid; 
+    grid-template-columns: 1fr 1fr; 
+    gap: 40px; 
+    align-items: center;
+}
+.about-img {
+    width: 320px;             /* fixed size for perfect circle */
+    height: 330px;
+    border-radius: 50%;       /* makes the image circular */
+    object-fit: cover;        /* crops nicely inside circle */
+    display: block;
+    margin: auto;             /* centers image */
+    box-shadow: 0 4px 18px rgba(0,0,0,0.18);
+}
+
+.about h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+    color: #002a66;
+}
+.about p {
+    font-size: 17px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* PROJECTS */
+.projects { 
+    padding: 60px 0; 
+    text-align: center; 
+    background: #f8faff; 
+}
+.projects h2 {
+    font-size: 36px;
+    color: #002a66;
+}
+.project-grid { 
+    margin-top: 30px; 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+    gap: 25px; 
+}
+.project-card { 
+    background: #fff;
+    padding: 20px;                    /* increased padding */
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.10);
+    min-height: 320px;                /* makes card taller */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+.read-btn {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 10px 18px;
+    background: #0055ff;
+    color: #fff;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.read-btn:hover {
+    background: #003bbd;
+}
+
+.project-card img { 
+    width: 100%; 
+    height: 230px;                    /* bigger image */
+    object-fit: cover; 
+    border-radius: 10px; 
+}
+.project-card h3 {
+    margin-top: 10px;
+}
+
+/* CLIENTS */
+.clients { 
+    padding: 60px 0; 
+    text-align: center; 
+}
+.clients h2 {
+    font-size: 36px;
+    color: #002a66;
+}
+.client-grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); 
+    gap: 25px; 
+    margin-top: 30px;
+}
+.client-card {
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.08);
+    background: #fff;
+}
+.client-card img { 
+    width: 100px; 
+    height: 100px; 
+    border-radius: 50%; 
+    object-fit: cover; 
+}
+.client-card p {
+    color: #555;
+    margin-top: 10px;
+}
+.client-card .designation {
+    font-size: 14px;
+    font-weight: 500;
+    
+    color: #007BFF; /* Blue color */
+    margin-bottom: 10px;
+}
+
+/* NEWSLETTER SECTION */
+.newsletter {
+    width: 100%;
+    height: 320px;
+    background: url("../Images/villa.svg") center/cover no-repeat;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Dark overlay */
+.newsletter-overlay {
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.45);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Heading text */
+.newsletter-overlay h2 {
+    color: #fff;
+    font-size: 24px;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+/* Form container */
+.newsletter-form {
+    display: flex;
+    gap: 0;
+    background: #fff;
+    border-radius: 50px;
+    overflow: hidden;
+    width: 450px;
+    max-width: 90%;
+}
+
+/* Input */
+.newsletter-form input {
+    flex: 1;
+    padding: 12px 18px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+}
+
+/* Subscribe button */
+.newsletter-form button {
+    padding: 12px 20px;
+    background: #0055ff;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    border-radius: 0;
+    transition: 0.3s;
+}
+
+.newsletter-form button:hover {
+    background: #003bbd;
+}
+
+
+/* FOOTER */
+/* FOOTER */
+.footer {
+    background: #002244;
+    color: #fff;
+    padding: 50px 0 25px;
+    margin-top: 40px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.footer-col h3 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.footer-col h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.footer-col p {
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.footer-col a {
+    display: block;
+    color: #d7e6ff;
+    font-size: 14px;
+    margin-bottom: 6px;
+    text-decoration: none;
+}
+
+.footer-col a:hover {
+    text-decoration: underline;
+}
+
+/* COPYRIGHT TEXT */
+.copy {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 14px;
+    color: #aac6ff;
+}
+
+/* RESPONSIVE — Min width support */
+@media (max-width: 768px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .footer-col {
+        margin-bottom: 20px;
+    }
+}
+/* LOGIN MODAL */
+.login-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.login-box {
+    background: white;
+    padding: 25px;
+    width: 360px;
+    border-radius: 14px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+    text-align: center;
+}
+
+.login-box h2 {
+    margin-bottom: 15px;
+    color: #002a66;
+}
+
+.login-box input,
+.login-box select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 12px;
+    border: 1px solid #cbd4e1;
+    border-radius: 8px;
+}
+
+.close-btn {
+    margin-top: 12px;
+    padding: 10px 18px;
+    background: #ff3b3b;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.close-btn:hover {
+    background: #d10000;
+}

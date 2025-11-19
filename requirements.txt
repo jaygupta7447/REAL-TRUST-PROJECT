@@ -1,3 +1,5 @@
 Flask
 Flask_SQLAlchemy
 flask-cors
+gunicorn
+python-dotenv
